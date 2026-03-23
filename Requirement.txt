@@ -1,0 +1,6 @@
+opencv-python
+mediapipe
+numpy
+pygame
+requests
+#(YOU HAVE TO CREATE THE PYTHON VIRTUAL ENVIRONMENT .TESTENV THEN YOU WILL TRY IN YOUR TERMINAL)
